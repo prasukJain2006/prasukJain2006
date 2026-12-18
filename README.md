@@ -35,7 +35,7 @@ Final-year **B.Tech in Artificial Intelligence & Machine Learning** student at *
 | **[RAG Document Q&A](https://github.com/prasukJain2006/rag-doc-qa)** | Ask questions over documents and get grounded, cited answers that abstain when the answer isn't in the source | Chunking · TF-IDF retrieval · Gemini grounded path · Docker · 30-question eval: **hit@3 1.00**, keyword coverage **0.867**, **1.05 ms** mean retrieval latency · [Live demo](https://prasuk-jain.netlify.app) |
 | **[Mock AI Interview](https://github.com/prasukJain2006/mockAiInterview)** | Multimodal interview-practice system that transcribes answers and scores communication | Whisper transcription · Sentence Transformers scoring · SQLite sessions |
 | **[Next Word Prediction](https://github.com/prasukJain2006/next_word_prediction)** | LSTM language model that predicts the next word in a sequence | TensorFlow/Keras · sequence modelling · text preprocessing |
-| **[Face Detection](https://github.com/prasukJain2006/Face_Detection)** | Real-time face detection pipeline | OpenCV · Haar cascades · live webcam inference |
+| **[Face Detection](https://github.com/prasukJain2006/Face_Detection)** | Real-time face detection and face-shape classification | OpenCV · MediaPipe facial landmarks · five-shape pipeline |
 
 ---
 
